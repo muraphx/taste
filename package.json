@@ -1,0 +1,30 @@
+{
+  "name": "@mzphx/taste",
+  "version": "0.1.0",
+  "description": "Free open-source anti-slop DESIGN.md and CSS token packs for AI agents and frontend teams.",
+  "type": "module",
+  "bin": {
+    "taste": "./bin/taste.mjs"
+  },
+  "files": [
+    "bin/",
+    "packs/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "design-md",
+    "anti-slop",
+    "css",
+    "mzphx"
+  ],
+  "license": "MIT"
+}
